@@ -9,3 +9,5 @@ plugins:
 
 header_pages:
   - index.md
+  - genesis-tiles/index.md
+  - adventure-tiles/index.md
