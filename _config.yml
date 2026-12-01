@@ -1,5 +1,11 @@
-title: Genesis Tiles Documentation
-description: Official product lines, specifications, and layout guides for Genesis Tiles.
+title: wag3tails Tiles
+description: Interlocking play tiles for screen-free storytelling and modular world-building
 theme: minima
-exclude:
-  - internal/
+
+markdown: kramdown
+
+plugins:
+  - jekyll-seo-tag
+
+header_pages:
+  - index.md
