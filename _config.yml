@@ -1,0 +1,5 @@
+title: Genesis Tiles Documentation
+description: Official product lines, specifications, and layout guides for Genesis Tiles.
+theme: minima
+exclude:
+  - internal/
