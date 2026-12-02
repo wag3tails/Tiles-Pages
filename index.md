@@ -49,7 +49,7 @@ Every **wag3tails Tile** is engineered around a standardized modular grid with a
 <div class="line-showcase">
   <div class="line-card genesis-border">
     <h2>Genesis Tiles</h2>
-    <p>Faith- and narrative-driven play tiles centered on biblical stories and foundational landscapes—built for homeschooling families, Sunday schools, and imaginative home play.</p>
+    <p>Faith- and narrative-driven play tiles centered on biblical stories and foundational landscapes - built for homeschooling families, Sunday schools, and imaginative home play.</p>
     <ul>
       <li><strong>Town (24"×48"):</strong> Garden of Eden, Noah's Ark, and The Wilderness / Mt. Sinai</li>
       <li><strong>City (48"×48"):</strong> Ancient Jerusalem and Sea of Galilee</li>
@@ -59,7 +59,7 @@ Every **wag3tails Tile** is engineered around a standardized modular grid with a
 
   <div class="line-card adventure-border">
     <h2>Adventure Tiles</h2>
-    <p>Action- and exploration-focused play tiles built for toy vehicles, figures, and everyday environments—designed to link together into massive custom setups.</p>
+    <p>Action- and exploration-focused play tiles built for toy vehicles, figures, and everyday environments - designed to link together into massive custom setups.</p>
     <ul>
       <li><strong>Core Assortment:</strong> Race Track, Urban Downtown, Military Base, Construction Site, and Castle</li>
       <li><strong>Modular Expansion:</strong> Crossing, Town, City, and World tiers</li>
@@ -86,22 +86,3 @@ Every **wag3tails Tile** is engineered around a standardized modular grid with a
     <figcaption><strong>Urban Downtown (Early Concept)</strong> — Multi-lane streets, crosswalks, and city blocks (<em>Adventure Tiles</em>)</figcaption>
   </figure>
 </div>
-
-
-# wag3tails Tiles
-
-**wag3tails Tiles** is a system of interlocking children's play tiles designed for screen-free storytelling, creative motor skills, and open-ended world-building. Tiles connect cleanly across designs and product lines so kids can expand their play spaces over time.
-
-## Modular Size Tiers
-* **Crossing (`24"×24"`):** Compact square connector module
-* **Town (`24"×48"`):** Starter and corridor rectangular module
-* **City (`48"×48"`):** Larger square hub module
-* **World (`48"×96"`):** Expansive flagship module
-
-## Product Lines
-
-### Genesis Tiles
-Faith- and narrative-driven play tiles centered on foundational landscapes and biblical stories - including Garden of Eden, Noah's Ark, Mt. Sinai, Ancient Jerusalem, and the Sea of Galilee - built for homeschoolers, Sunday schools, and family/faith-based channels.
-
-### Adventure Tiles
-Action- and exploration-focused play tiles built for vehicles, outdoor/tactical play, and everyday environments - starting with Race Track, Urban Downtown, Military Base, Construction Site, and Castle with additional modular sizes and themes expanding over time.
